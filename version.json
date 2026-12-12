@@ -1,8 +1,8 @@
 {
- "versionCode": 12,
- "versionName": "1.10",
- "apkUrl": "https://tayo-farm.github.io/qaddasat/%D9%82%D8%AF%D8%A7%D8%B3%D8%A7%D8%AA-1.10.apk",
+ "versionCode": 13,
+ "versionName": "1.11",
+ "apkUrl": "https://tayo-farm.github.io/qaddasat/%D9%82%D8%AF%D8%A7%D8%B3%D8%A7%D8%AA-1.11.apk",
  "size": 2305153,
- "sha256": "2052be9c1c46e9b29890e9055d6f5606aacf395ba29c14605b36ac7fe7bf13d4",
- "notes": "54 قارئ و185 تسجيل. التحديث بقى بيجيب آخر نسخة من غير كاش، وبيوري رقم النسخة فوق، ولو التحميل فشل بيظهر لينك مباشر."
+ "sha256": "fb71b36ad1b5b4474bc932d24c5ab689889b1f54ccb25c88264fc8a96fb9c535",
+ "notes": "54 قارئ و185 تسجيل. البيانات بقت بتتقرأ من جديد بعد كل تحديث (مفيش كاش قديم)، وفي إعدادات فيها إعادة تحميل البيانات ورقم النسخة وعدد القراء."
 }
