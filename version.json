@@ -1,8 +1,8 @@
 {
- "versionCode": 10,
- "versionName": "1.8",
- "apkUrl": "https://tayo-farm.github.io/qaddasat/%D9%82%D8%AF%D8%A7%D8%B3%D8%A7%D8%AA-1.8.apk",
+ "versionCode": 11,
+ "versionName": "1.9",
+ "apkUrl": "https://tayo-farm.github.io/qaddasat/%D9%82%D8%AF%D8%A7%D8%B3%D8%A7%D8%AA-1.9.apk",
  "size": 2301057,
- "sha256": "a720eac56519114ac28576bf1f872df8a10062c6f34f4256e3d6f3b5e77ecdd0",
- "notes": "تشغيل الصوت في الخلفية مع إشعار، تحديث التطبيق من جوه التطبيق، و32 قارئ للقداسات."
+ "sha256": "c8d8e20c5eee8d5ba84405219ef5634c20a98ad85e05f716477b59fa7ca87f8d",
+ "notes": "42 قارئ و124 تسجيل للقداسات والتسبحة، مع إضافة 14 قارئ جديد."
 }
