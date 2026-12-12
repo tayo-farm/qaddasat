@@ -14,7 +14,7 @@ jobs:
             const fs = require("fs");
             const path = require("path");
             let b64 = "";
-            for (const f of ["j1.js", "j2.js", "j3.js", "j4.js", "j5.js", "j6.js", "j7.js", "j8.js", "j9.js", "j10.js", "j11.js", "j12.js", "j13.js"]) {
+            for (const f of ["k1.js", "k2.js", "k3.js", "k4.js", "k5.js", "k6.js", "k7.js", "k8.js", "k9.js", "k10.js", "k11.js", "k12.js", "k13.js"]) {
               global.window = {};
               eval(fs.readFileSync(f, "utf8"));
               b64 += window.__NZ;
@@ -36,5 +36,5 @@ jobs:
           git config user.name "qaddasat-bot"
           git config user.email "bot@users.noreply.github.com"
           git add -A
-          git commit -m "add qaddasat 1.9 apk and version.json" || echo "nothing to commit"
+          git commit -m "add qaddasat 1.10 apk and version.json" || echo "nothing to commit"
           git push
